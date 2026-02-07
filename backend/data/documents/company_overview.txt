@@ -1,0 +1,18 @@
+TechCorp Solutions - Company Overview
+
+TechCorp Solutions is a B2B SaaS company founded in 2019, headquartered in San Francisco, California. The company specializes in providing AI-powered customer relationship management (CRM) and sales automation tools for mid-market and enterprise businesses.
+
+Mission: To empower sales teams with intelligent automation that drives revenue growth and customer satisfaction.
+
+Key Facts:
+- Founded: 2019
+- Employees: 450+
+- Customers: 2,000+ companies worldwide
+- Annual Revenue: $85M ARR (2024)
+- Funding: Series C ($120M total raised)
+- CEO: Alexandra Rivera
+- CTO: James Park
+
+TechCorp's flagship product is "SalesFlow AI" — an intelligent sales platform that combines CRM, pipeline management, lead scoring, and automated outreach. The platform uses machine learning to predict deal outcomes and recommend next best actions for sales representatives.
+
+The company serves customers across 40+ countries and maintains offices in San Francisco, London, and Singapore. TechCorp has been recognized as a Leader in Gartner's Magic Quadrant for Sales Force Automation for two consecutive years.

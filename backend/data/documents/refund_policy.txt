@@ -1,0 +1,31 @@
+TechCorp Solutions - Refund and Cancellation Policy
+
+Refund Policy:
+TechCorp offers a 30-day money-back guarantee on all new subscriptions. If you are not satisfied with our product within the first 30 days of your paid subscription, you can request a full refund.
+
+Cancellation Policy:
+- Monthly subscriptions: Cancel anytime. Your access continues until the end of the current billing period.
+- Annual subscriptions: Cancel anytime. You will receive a prorated refund for the unused portion of your subscription, minus a 10% early termination fee.
+- Enterprise contracts: Subject to the terms outlined in your specific agreement. Typically requires 60-day written notice.
+
+How to Cancel:
+1. Go to Settings > Billing > Subscription
+2. Click "Cancel Subscription"
+3. Follow the prompts to confirm cancellation
+4. You will receive a confirmation email
+
+Refund Processing:
+- Credit card refunds: Processed within 5-7 business days
+- ACH refunds: Processed within 10-14 business days
+- Wire transfer refunds: Processed within 14-21 business days
+
+Data After Cancellation:
+- Your data is retained for 30 days after cancellation
+- You can export your data at any time during this period
+- After 30 days, all data is permanently and irreversibly deleted
+- We provide a data export tool in CSV and JSON formats
+
+Exceptions:
+- Refunds are not available for add-on purchases (e.g., additional storage, premium support packages)
+- Promotional or discounted subscriptions may have different refund terms as specified at the time of purchase
+- Accounts terminated for Terms of Service violations are not eligible for refunds

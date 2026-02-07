@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+langchain-openai
+langchain-core
+langgraph
+openai
+chromadb
+pydantic
+pydantic-settings
+python-dotenv

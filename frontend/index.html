@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assessment — Intelligent Query Router</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-left">
+                <div class="logo">⚡</div>
+                <div>
+                    <h1>AI Query Router</h1>
+                    <p class="subtitle">Intelligent routing • RAG • Tool calling • Guardrails</p>
+                </div>
+            </div>
+            <div class="header-right">
+                <button class="btn-icon" id="logsBtn" title="View Logs">📊</button>
+                <button class="btn-icon" id="statsBtn" title="Feedback Stats">📈</button>
+                <span class="health-dot" id="healthDot" title="Backend status"></span>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Chat Area -->
+            <div class="chat-area" id="chatArea">
+                <div class="welcome-msg" id="welcomeMsg">
+                    <div class="welcome-icon">🤖</div>
+                    <h2>Welcome to the AI Assessment System</h2>
+                    <p>I route queries intelligently — no unnecessary searches, clear reasoning for every decision.</p>
+                    <div class="example-queries">
+                        <p class="examples-title">Try these:</p>
+                        <button class="example-btn" onclick="sendExample(this)">What is TechCorp's annual revenue?</button>
+                        <button class="example-btn" onclick="sendExample(this)">Get status of LEAD-001</button>
+                        <button class="example-btn" onclick="sendExample(this)">What's the pricing for the enterprise plan?</button>
+                        <button class="example-btn" onclick="sendExample(this)">Hello, how are you?</button>
+                        <button class="example-btn" onclick="sendExample(this)">What's the travel policy for Japan?</button>
+                        <button class="example-btn" onclick="sendExample(this)">Write me a poem</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="input-area">
+                <div class="input-wrapper">
+                    <textarea id="queryInput" placeholder="Ask something..." rows="1" autofocus></textarea>
+                    <button class="send-btn" id="sendBtn" onclick="sendQuery()">
+                        <span>➤</span>
+                    </button>
+                </div>
+                <p class="input-hint">Press Enter to send • Shift+Enter for new line</p>
+            </div>
+        </div>
+
+        <!-- Logs Modal -->
+        <div class="modal-overlay" id="logsModal">
+            <div class="modal">
+                <div class="modal-header">
+                    <h2>📊 Structured Logs</h2>
+                    <button class="modal-close" onclick="closeModal('logsModal')">✕</button>
+                </div>
+                <div class="modal-body" id="logsContent">
+                    <p class="loading">Loading logs...</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Stats Modal -->
+        <div class="modal-overlay" id="statsModal">
+            <div class="modal">
+                <div class="modal-header">
+                    <h2>📈 Feedback Statistics</h2>
+                    <button class="modal-close" onclick="closeModal('statsModal')">✕</button>
+                </div>
+                <div class="modal-body" id="statsContent">
+                    <p class="loading">Loading stats...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

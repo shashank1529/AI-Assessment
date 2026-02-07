@@ -1,0 +1,31 @@
+TechCorp Solutions - Frequently Asked Questions
+
+Q: What is the free trial period?
+A: TechCorp offers a 14-day free trial on all plans. No credit card required. You get full access to all features during the trial period.
+
+Q: Can I switch plans at any time?
+A: Yes, you can upgrade or downgrade your plan at any time. When upgrading, the new pricing takes effect immediately with prorated charges. When downgrading, the change takes effect at the next billing cycle.
+
+Q: What payment methods do you accept?
+A: We accept all major credit cards (Visa, MasterCard, American Express), ACH bank transfers, and wire transfers for annual enterprise contracts.
+
+Q: Is there a setup fee?
+A: No setup fee for Starter and Professional plans. Enterprise plans include a dedicated onboarding package at no additional cost.
+
+Q: How does data migration work?
+A: TechCorp provides free data migration from major CRM platforms (Salesforce, HubSpot, Pipedrive). Our migration team handles the entire process, typically completed within 5-10 business days.
+
+Q: What is your uptime guarantee?
+A: We guarantee 99.9% uptime SLA for all plans. Enterprise customers receive a 99.99% uptime SLA with financial credits for any downtime.
+
+Q: Do you offer training?
+A: Yes. All plans include access to our self-serve knowledge base and video tutorials. Professional plans include monthly group training webinars. Enterprise plans include dedicated training sessions and a customer success manager.
+
+Q: What happens to my data if I cancel?
+A: Upon cancellation, your data is retained for 30 days. You can export all your data at any time. After 30 days, data is permanently deleted in accordance with our data retention policy.
+
+Q: Can I use the API on the Starter plan?
+A: API access is available on Professional and Enterprise plans only. The Starter plan does not include API access.
+
+Q: What browsers are supported?
+A: SalesFlow AI supports the latest versions of Chrome, Firefox, Safari, and Microsoft Edge. We also have native mobile apps for iOS and Android.
